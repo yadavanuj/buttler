@@ -1,0 +1,9 @@
+[
+  {
+    "videos": [
+      "output/Phv_ruinx8A_001_source.mp4",
+      "output/Phv_ruinx8A_001_trim_02.mp4"
+    ],
+    "output": "highlights.mp4"
+  }
+]
