@@ -14,3 +14,4 @@ __pycache__/
 # Generated downloads, screenshots, trims, and stitch outputs
 output/
 *TEMP_MPY_*.mp4
+*.mp4
